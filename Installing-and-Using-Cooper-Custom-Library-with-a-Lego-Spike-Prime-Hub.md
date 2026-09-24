@@ -4,7 +4,7 @@ Welcome to the cooper wiki! Below you will find instructions for installing and 
 
 <img width="678" height="587" alt="image" src="https://github.com/user-attachments/assets/e2e534dc-a4e4-4a0f-99ed-b1b0ba099d05" />
 
-2) Copy the code from https://github.com/platinumpizzeriarobotics/cooper/blob/main/cooper.py and paste it into you project window
+2) Copy the code from https://github.com/platinumpizzeriarobotics/cooper/blob/main/cooper.py and paste it into your project window
 
 <img width="1029" height="746" alt="image" src="https://github.com/user-attachments/assets/09b2446d-0933-4c02-bb2b-7047a56a2735" />
 
