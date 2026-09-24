@@ -15,11 +15,11 @@ Welcome to the cooper wiki! Below you will find instructions for installing and 
 4) Connect to your robot, and then push the yellow arrow to download the cooper library
 
 <img width="146" height="113" alt="image" src="https://github.com/user-attachments/assets/eb0347e2-b7fd-4fd0-a0a7-f97b5d25099c" />
-
+<br/>
 <img width="151" height="154" alt="image" src="https://github.com/user-attachments/assets/bd1098fc-2cba-4a43-a033-01ad5187b58c" />
-
+<br/>
 <img width="467" height="221" alt="image" src="https://github.com/user-attachments/assets/8941d324-89b3-4468-bcc5-900862460c2e" />
-
+<br/>
 5) Try out some of the custom functions
 
 <img width="638" height="443" alt="image" src="https://github.com/user-attachments/assets/67389af2-73d6-4f66-9f0d-b793fdc6c21d" />
