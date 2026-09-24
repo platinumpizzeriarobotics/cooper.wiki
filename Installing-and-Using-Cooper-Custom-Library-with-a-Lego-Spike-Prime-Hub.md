@@ -22,5 +22,6 @@ Welcome to the cooper wiki! Below you will find instructions for installing and 
 <br/>
 5) Try out some of the custom functions
 
-<img width="638" height="443" alt="image" src="https://github.com/user-attachments/assets/67389af2-73d6-4f66-9f0d-b793fdc6c21d" />
+<img width="960" height="452" alt="image" src="https://github.com/user-attachments/assets/85d0c319-ac32-46ef-a328-fe5c864bd671" />
+
 
